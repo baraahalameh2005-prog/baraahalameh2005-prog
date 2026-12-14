@@ -13,7 +13,7 @@
 <br>
 
 <p align="center">
-  <a href="mailto:baraah.alameh2005@gmail.com">Email</a> •
-  <a href="https://www.linkedin.com/in/baraah-youssef-459262411/">LinkedIn</a> •
-  <a href="https://github.com/baraahalameh2005-prog">GitHub</a>
+  🌐 <a href="https://baraahalameh2005-prog.github.io/" target="_blank">
+    <strong>Visit My Portfolio</strong>
+  </a>
 </p>
