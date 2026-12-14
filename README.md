@@ -1,13 +1,8 @@
-<h1 align="center">Hi 👋, I'm Baraah Alameh</h1>
+ <h1 align="center">Hi 👋, I'm Baraah Alameh</h1>
 
-<h3 align="center">
-Computer Science Student 💻 | Front-End Developer 🌐 | React Native Enthusiast 📱
-</h3>
+<h3 align="center"> Computer Science Student 💻 | Front-End Developer 🌐 | Aspiring Full-Stack Developer </h3>
 
-<p align="center">
-Passionate about building responsive websites and mobile applications.  
-Currently improving my Front-End development skills and creating projects to strengthen my experience.
-</p>
+<p align="center"> Passionate about software development and building responsive, user-friendly web applications. Interested in both Front-End and Back-End development, and continuously expanding my technical skills through hands-on projects and practical experience. </p>
 
 <br>
 
