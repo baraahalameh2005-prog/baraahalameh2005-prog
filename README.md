@@ -13,7 +13,5 @@
 <br>
 
 <p align="center">
-  <a href="https://baraahalameh2005-prog.github.io/" target="_blank" rel="noopener noreferrer">
-    <img src="https://img.shields.io/badge/🌐%20Visit%20My%20Portfolio-8B5CF6?style=for-the-badge" alt="Visit My Portfolio">
-  </a>
+
 </p>
